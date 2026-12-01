@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:10:35Z",
+ "updated_at": "2026-12-01T18:15:24Z",
  "checkin_start": "2026-12-06",
  "checkin_end": "2026-12-07",
  "people": 1,
@@ -15,7 +15,7 @@
      "checkout": "2026-12-07",
      "available": [
       {
-       "room": "單人房",
+       "room": "【電梯旁】單人房",
        "smoking": "禁煙",
        "plan": "標準方案",
        "rooms": 1,
