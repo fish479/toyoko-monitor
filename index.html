@@ -203,7 +203,7 @@ function go(name){
     $("tab-"+t).style.display = t===name ? "block":"none";
     $("nav-"+t).classList.toggle("on", t===name);
   }
-  if (name==="status") loadResults();
+  if (name==="status"){ $("badge").style.display="none"; loadResults(); }
 }
 
 /* ================= 酒店列表 ================= */
@@ -312,6 +312,7 @@ async function startMonitor(){
     };
     await ghWrite("config.json", JSON.stringify(cfg,null,2), "update monitor config from app");
     await ghDispatch();
+    seen = {}; saveSeen();   // 新監察:重設偵測基準,之後見到嘅房都算「新空房」通知一次
     toast("🎉 已啟動!大約 1 分鐘後去「空房狀況」睇結果");
     persistSel();
     setTimeout(()=>{ go("status"); loadResults(); }, 1500);
@@ -323,7 +324,9 @@ async function startMonitor(){
 }
 
 /* ================= 空房狀況 ================= */
-let lastAvailSig = "";
+/* 新空房偵測:有「新出現/多咗」嘅房先通知;全滿房完全靜默;刷新/重開都唔會重複通知 */
+let seen = JSON.parse(localStorage.getItem("ty_seen")||"{}");
+const saveSeen = () => localStorage.setItem("ty_seen", JSON.stringify(seen));
 async function loadResults(){
   const g = gh();
   if (!g.o||!g.r){ $("results").innerHTML = '<div class="muted">請先去「後端設定」填好 GitHub 用戶名同倉庫</div>'; return; }
@@ -366,13 +369,36 @@ function renderResults(d){
     html += `<div class="card hotel-card"><div class="hn">🏨 ${h.name}</div>${inner}</div>`;
   }
   $("results").innerHTML = html || '<div class="muted">設定入面冇酒店</div>';
-  // 新空房提示 badge
-  const sig = JSON.stringify(d.hotels.map(h=>h.nights.map(n=>n.available.map(a=>a.room+a.rooms+(a.price||"")))));
-  if (lastAvailSig && sig!==lastAvailSig && availCount>0){
-    $("badge").style.display="inline-block";
+
+  // ===== 新空房偵測 =====
+  // 每晚逐一比較「上一次見過嘅房況」:有新出現嘅房 / 房數多咗 → 算新空房
+  // 淨係房數減少、價錢變、全滿房 → 一律唔通知
+  const newEvents = [];
+  for (const h of d.hotels){
+    for (const n of h.nights){
+      const k = h.code + "|" + n.checkin;
+      const curMap = {};
+      n.available.forEach(a => { curMap[a.room+"|"+a.smoking+"|"+a.plan] = a.rooms; });
+      if (n.available.length){
+        const prev = seen[k] || {};
+        let hasNew = false;
+        for (const [ek, cnt] of Object.entries(curMap)){
+          if (prev[ek] === undefined || cnt > prev[ek]) hasNew = true;
+        }
+        if (hasNew) newEvents.push(strip(h.name)+" "+n.checkin.slice(5).replace("-","/"));
+      }
+      seen[k] = curMap;
+    }
   }
-  lastAvailSig = sig;
-  if (availCount===0) $("badge").style.display="none";
+  saveSeen();
+  if (newEvents.length){
+    const msg = "🔔 有房呀!" + newEvents.slice(0,3).join("、") + (newEvents.length>3?" 等":"");
+    toast(msg, 6000);
+    try { if (navigator.vibrate) navigator.vibrate([200,100,200]); } catch(e){}
+    if ($("tab-status").style.display==="none") $("badge").style.display="inline-block";
+  } else if (availCount===0){
+    $("badge").style.display="none";   // 全滿房:唔會有任何通知/badge
+  }
   $("hdrInfo").textContent = `監察 ${d.checkin_start.slice(5)} ~ ${d.checkin_end.slice(5)} · ${d.people}人${d.rooms}房 · 每5分鐘更新`;
 }
 
@@ -387,7 +413,7 @@ function renderResults(d){
   if (selSt.rooms) $("vRooms").textContent = selSt.rooms;
   if (selSt.smoking) $("smoking").value = selSt.smoking;
   renderList();
-  setInterval(()=>{ if ($("tab-status").style.display!=="none") loadResults(); }, 60000);
+  setInterval(loadResults, 60000);   // 喺任何分頁都自動檢查,有新空房就通知
 })();
 </script>
 </body>
