@@ -1,0 +1,283 @@
+{
+ "updated_at": "2026-12-01T13:07:08",
+ "checkin_start": "2026-12-03",
+ "checkin_end": "2026-12-07",
+ "people": 1,
+ "rooms": 1,
+ "smoking": "noSmoking",
+ "hotels": [
+  {
+   "code": "00057",
+   "name": "東橫INN 北海道函館站前大門",
+   "nights": [
+    {
+     "checkin": "2026-12-03",
+     "checkout": "2026-12-04",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 3,
+       "price": 6700
+      },
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "推活應援！～與玩偶一起的住宿方案～",
+       "rooms": 2,
+       "price": 7000
+      },
+      {
+       "room": "雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 11,
+       "price": 8200
+      },
+      {
+       "room": "雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 8,
+       "price": 9200
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00057&start=2026-12-03&end=2026-12-04&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-04",
+     "checkout": "2026-12-05",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 6700
+      },
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "推活應援！～與玩偶一起的住宿方案～",
+       "rooms": 1,
+       "price": 7000
+      },
+      {
+       "room": "經濟雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 6700
+      },
+      {
+       "room": "尊享升級房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 7700
+      },
+      {
+       "room": "雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 11,
+       "price": 8200
+      },
+      {
+       "room": "雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 7,
+       "price": 9200
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00057&start=2026-12-04&end=2026-12-05&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-05",
+     "checkout": "2026-12-06",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 6700
+      },
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "推活應援！～與玩偶一起的住宿方案～",
+       "rooms": 1,
+       "price": 7000
+      },
+      {
+       "room": "尊享升級房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 7700
+      },
+      {
+       "room": "雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 11,
+       "price": 8200
+      },
+      {
+       "room": "雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 8,
+       "price": 9200
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00057&start=2026-12-05&end=2026-12-06&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-06",
+     "checkout": "2026-12-07",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 30,
+       "price": 6700
+      },
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "推活應援！～與玩偶一起的住宿方案～",
+       "rooms": 2,
+       "price": 7000
+      },
+      {
+       "room": "經濟雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 6700
+      },
+      {
+       "room": "無障礙雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 10400
+      },
+      {
+       "room": "尊享升級房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 2,
+       "price": 7700
+      },
+      {
+       "room": "雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 8,
+       "price": 8200
+      },
+      {
+       "room": "雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 9,
+       "price": 9200
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00057&start=2026-12-06&end=2026-12-07&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-07",
+     "checkout": "2026-12-08",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 6,
+       "price": 6700
+      },
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "推活應援！～與玩偶一起的住宿方案～",
+       "rooms": 2,
+       "price": 7000
+      },
+      {
+       "room": "無障礙雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 10400
+      },
+      {
+       "room": "尊享升級房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 2,
+       "price": 7700
+      },
+      {
+       "room": "雙床房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 9,
+       "price": 8200
+      },
+      {
+       "room": "雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 5,
+       "price": 9200
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00057&start=2026-12-07&end=2026-12-08&people=1&room=1&smoking=noSmoking"
+    }
+   ]
+  },
+  {
+   "code": "00043",
+   "name": "東橫INN 博多口站前",
+   "nights": [
+    {
+     "checkin": "2026-12-03",
+     "checkout": "2026-12-04",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-03&end=2026-12-04&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-04",
+     "checkout": "2026-12-05",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-04&end=2026-12-05&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-05",
+     "checkout": "2026-12-06",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-05&end=2026-12-06&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-06",
+     "checkout": "2026-12-07",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-06&end=2026-12-07&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-07",
+     "checkout": "2026-12-08",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-07&end=2026-12-08&people=1&room=1&smoking=noSmoking"
+    }
+   ]
+  }
+ ]
+}
