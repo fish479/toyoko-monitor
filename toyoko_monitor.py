@@ -23,7 +23,7 @@ import logging
 import urllib.parse
 import urllib.request
 import urllib.error
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 # ---------------------------------------------------------------- 基本設定
@@ -258,7 +258,8 @@ def write_results(cfg: dict, state: dict, path: Path) -> None:
     """將目前空房狀況寫入 results.json(畀 App 讀取)。"""
     nights = list(parse_checkin_dates(cfg))
     data = {
-        "updated_at": datetime.now().isoformat(timespec="seconds"),
+        # 用 UTC(+Z),App 會自動轉做用家手機嘅本地時間顯示
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "checkin_start": cfg["checkin_start"],
         "checkin_end": cfg["checkin_end"],
         "people": cfg.get("people", 1),
