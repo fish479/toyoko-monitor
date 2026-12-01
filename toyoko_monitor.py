@@ -288,6 +288,20 @@ def write_results(cfg: dict, state: dict, path: Path) -> None:
     log.info("結果已寫入 %s", p)
 
 
+def notify_error_once(cfg: dict, state: dict, reason: str) -> None:
+    """雲端模式:出錯時經 Telegram 通知(最多每2小時一次,避免轟炸)。"""
+    token, chat = cfg.get("telegram_token"), cfg.get("chat_id")
+    if not token or not chat:
+        return
+    last = state.get("_last_err_notify") or 0
+    now = time.time()
+    if now - last < 2 * 3600:
+        return
+    state["_last_err_notify"] = now
+    save_state(state)
+    send_telegram(token, chat, "⚠️ 東橫監察出錯\n" + reason)
+
+
 def build_appear_message(hotel: dict, checkin: date, checkout: date, new_entries: list) -> str:
     lines = [f"🏨 <b>{esc(hotel['name'])}</b> 有房呀!🔔", ""]
     lines.append(f"📅 <b>{fmt_day(checkin)}</b> 入住 → {fmt_day(checkout)} 退房")
@@ -440,6 +454,7 @@ def main() -> None:
     try:
         while True:
             started = time.time()
+            err = None
             try:
                 stats = check_cycle(cfg, state, notify=True)
                 save_state(state)
@@ -476,12 +491,16 @@ def main() -> None:
             except KeyboardInterrupt:
                 raise
             except Exception as e:
+                err = e
                 log.error("一輪出錯(繼續運行): %s", e)
 
             if once_mode:
                 log.info("--once 模式,執行一次後結束")
-                # 雲端排程用:全部查詢都失敗時回傳錯誤,等 GitHub 標示該次運行失敗
-                if stats["checked"] == 0 and stats["failed"] > 0:
+                # 雲端模式錯誤通知:全部查詢失敗 / 程式出錯 → Telegram 提醒(最多每2小時一次)
+                if (stats["checked"] == 0 and stats["failed"] > 0) or err is not None:
+                    reason = ("所有空房查詢都失敗 — 可能官網封鎖/改版或網絡中斷。"
+                              if err is None else f"程式錯誤:{err}")
+                    notify_error_once(cfg, state, reason)
                     sys.exit(1)
                 return
 
