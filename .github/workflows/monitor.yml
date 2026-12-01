@@ -1,0 +1,38 @@
+name: toyoko-monitor
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # 每 5 分鐘一次(UTC 時區,唔使理)
+  workflow_dispatch: {}      # 允許喺網頁手動撳「Run workflow」測試
+
+permissions:
+  contents: write
+
+concurrency:
+  group: toyoko-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 讀取程式碼
+        uses: actions/checkout@v4
+
+      - name: 安裝 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 查空房 + 寫結果檔
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python toyoko_monitor.py --once --results results.json
+
+      - name: 儲存狀態 + 結果
+        run: |
+          git config user.name "toyoko-bot"
+          git config user.email "toyoko-bot@users.noreply.github.com"
+          git add state.json results.json
+          git diff --cached --quiet || (git commit -m "update state [skip ci]" && git push)
