@@ -1,0 +1,25 @@
+{
+  "_說明": "東橫INN空房監察設定檔。改完儲存,重新啟動程式就會生效。",
+
+  "telegram_token": "9075474729:AAFV-7aLW-gGmzr5qTp3kXZ8-Ud7i3sRfBU",
+  "chat_id": "8197394845",
+
+  "hotels": [
+    { "code": "00043", "name": "東橫INN 博多口站前" }
+  ],
+
+  "_日期說明": "監察 checkin_start 至 checkin_end 之間「每一晚」的空房 (checkin_end 當日本身是最後一晚入住)。即係 12/3、12/4、12/5、12/6 四晚,12月7日退房。",
+  "checkin_start": "2026-12-03",
+  "checkin_end": "2026-12-06",
+
+  "people": 1,
+  "rooms": 1,
+  "_吸煙說明": "noSmoking = 只監察禁煙房(吸煙房完全忽略);all = 禁煙+吸煙都監察",
+  "smoking": "noSmoking",
+
+  "_頻率說明": "每幾多秒檢查一次。300 = 5分鐘;60 = 1分鐘。",
+  "interval_seconds": 300,
+
+  "notify_disappear": false,
+  "heartbeat_hours": 12
+}
