@@ -1,12 +1,7 @@
 {
   "telegram_token": "",
   "chat_id": "",
-  "hotels": [
-    {
-      "code": "00032",
-      "name": "東橫INN 博多站南"
-    }
-  ],
+  "hotels": [],
   "checkin_start": "2026-12-03",
   "checkin_end": "2026-12-31",
   "people": 1,
@@ -15,5 +10,5 @@
   "interval_seconds": 300,
   "notify_disappear": false,
   "heartbeat_hours": 0,
-  "paused": false
+  "paused": true
 }
