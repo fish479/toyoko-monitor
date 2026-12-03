@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:45:26Z",
+ "updated_at": "2026-12-03T12:50:27Z",
  "checkin_start": "2026-12-05",
  "checkin_end": "2026-12-06",
  "people": 1,
@@ -13,13 +13,28 @@
     {
      "checkin": "2026-12-05",
      "checkout": "2026-12-06",
-     "available": [],
+     "available": [
+      {
+       "room": "尊享升級房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 13400
+      }
+     ],
      "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-05&end=2026-12-06&people=1&room=1&smoking=noSmoking"
     },
     {
      "checkin": "2026-12-06",
      "checkout": "2026-12-07",
      "available": [
+      {
+       "room": "【單人房舘】經濟單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 9300
+      },
       {
        "room": "尊享升級房",
        "smoking": "禁煙",
