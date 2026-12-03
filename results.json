@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T13:15:24Z",
+ "updated_at": "2026-12-03T13:20:23Z",
  "checkin_start": "2026-12-05",
  "checkin_end": "2026-12-06",
  "people": 1,
@@ -26,6 +26,13 @@
        "plan": "標準方案",
        "rooms": 1,
        "price": 11800
+      },
+      {
+       "room": "【電梯旁】單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 9800
       },
       {
        "room": "尊享升級房",
