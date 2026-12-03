@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:50:24Z",
+ "updated_at": "2026-12-03T02:55:18Z",
  "checkin_start": "2026-12-05",
  "checkin_end": "2026-12-06",
  "people": 1,
@@ -18,7 +18,7 @@
        "room": "單人房",
        "smoking": "禁煙",
        "plan": "標準方案",
-       "rooms": 2,
+       "rooms": 1,
        "price": 12400
       }
      ],
