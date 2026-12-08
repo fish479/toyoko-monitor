@@ -3,12 +3,12 @@
   "chat_id": "",
   "hotels": [
     {
-      "code": "00032",
-      "name": "東橫INN 博多站南"
+      "code": "00043",
+      "name": "東橫INN 博多口站前"
     }
   ],
-  "checkin_start": "2026-12-08",
-  "checkin_end": "2026-12-31",
+  "checkin_start": "2027-12-04",
+  "checkin_end": "2027-12-05",
   "people": 1,
   "rooms": 1,
   "smoking": "noSmoking",
