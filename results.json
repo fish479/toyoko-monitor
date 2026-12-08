@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T12:08:42Z",
- "checkin_start": "2027-12-04",
- "checkin_end": "2027-12-05",
+ "updated_at": "2026-12-08T12:09:20Z",
+ "checkin_start": "2027-12-03",
+ "checkin_end": "2027-12-06",
  "people": 1,
  "rooms": 1,
  "smoking": "noSmoking",
@@ -10,6 +10,12 @@
    "code": "00043",
    "name": "東橫INN 博多口站前",
    "nights": [
+    {
+     "checkin": "2027-12-03",
+     "checkout": "2027-12-04",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-03&end=2027-12-04&people=1&room=1&smoking=noSmoking"
+    },
     {
      "checkin": "2027-12-04",
      "checkout": "2027-12-05",
@@ -21,6 +27,12 @@
      "checkout": "2027-12-06",
      "available": [],
      "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-05&end=2027-12-06&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2027-12-06",
+     "checkout": "2027-12-07",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-06&end=2027-12-07&people=1&room=1&smoking=noSmoking"
     }
    ]
   }
