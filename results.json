@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08T12:58:01Z",
- "checkin_start": "2027-12-03",
- "checkin_end": "2027-12-06",
+ "updated_at": "2026-12-08T12:58:48Z",
+ "checkin_start": "2026-12-15",
+ "checkin_end": "2026-12-31",
  "people": 1,
  "rooms": 1,
  "smoking": "noSmoking",
@@ -11,28 +11,122 @@
    "name": "東橫INN 博多口站前",
    "nights": [
     {
-     "checkin": "2027-12-03",
-     "checkout": "2027-12-04",
-     "available": [],
-     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-03&end=2027-12-04&people=1&room=1&smoking=noSmoking"
+     "checkin": "2026-12-15",
+     "checkout": "2026-12-16",
+     "available": [
+      {
+       "room": "經濟雙人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 11800
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-15&end=2026-12-16&people=1&room=1&smoking=noSmoking"
     },
     {
-     "checkin": "2027-12-04",
-     "checkout": "2027-12-05",
+     "checkin": "2026-12-16",
+     "checkout": "2026-12-17",
      "available": [],
-     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-04&end=2027-12-05&people=1&room=1&smoking=noSmoking"
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-16&end=2026-12-17&people=1&room=1&smoking=noSmoking"
     },
     {
-     "checkin": "2027-12-05",
-     "checkout": "2027-12-06",
+     "checkin": "2026-12-17",
+     "checkout": "2026-12-18",
      "available": [],
-     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-05&end=2027-12-06&people=1&room=1&smoking=noSmoking"
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-17&end=2026-12-18&people=1&room=1&smoking=noSmoking"
     },
     {
-     "checkin": "2027-12-06",
-     "checkout": "2027-12-07",
+     "checkin": "2026-12-18",
+     "checkout": "2026-12-19",
      "available": [],
-     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2027-12-06&end=2027-12-07&people=1&room=1&smoking=noSmoking"
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-18&end=2026-12-19&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-19",
+     "checkout": "2026-12-20",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-19&end=2026-12-20&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-20",
+     "checkout": "2026-12-21",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-20&end=2026-12-21&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-21",
+     "checkout": "2026-12-22",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-21&end=2026-12-22&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-22",
+     "checkout": "2026-12-23",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-22&end=2026-12-23&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-23",
+     "checkout": "2026-12-24",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-23&end=2026-12-24&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-24",
+     "checkout": "2026-12-25",
+     "available": [
+      {
+       "room": "單人房",
+       "smoking": "禁煙",
+       "plan": "標準方案",
+       "rooms": 1,
+       "price": 9800
+      }
+     ],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-24&end=2026-12-25&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-25",
+     "checkout": "2026-12-26",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-25&end=2026-12-26&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-26",
+     "checkout": "2026-12-27",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-26&end=2026-12-27&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-27",
+     "checkout": "2026-12-28",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-27&end=2026-12-28&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-28",
+     "checkout": "2026-12-29",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-28&end=2026-12-29&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-29",
+     "checkout": "2026-12-30",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-29&end=2026-12-30&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-30",
+     "checkout": "2026-12-31",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-30&end=2026-12-31&people=1&room=1&smoking=noSmoking"
+    },
+    {
+     "checkin": "2026-12-31",
+     "checkout": "2027-01-01",
+     "available": [],
+     "url": "https://www.toyoko-inn.com/china/search/result/room_plan/?hotel=00043&start=2026-12-31&end=2027-01-01&people=1&room=1&smoking=noSmoking"
     }
    ]
   }
