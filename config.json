@@ -1,14 +1,19 @@
 {
   "telegram_token": "",
   "chat_id": "",
-  "hotels": [],
-  "checkin_start": "2026-12-03",
-  "checkin_end": "2026-12-31",
+  "hotels": [
+    {
+      "code": "00043",
+      "name": "東橫INN 博多口站前"
+    }
+  ],
+  "checkin_start": "2027-12-04",
+  "checkin_end": "2027-12-05",
   "people": 1,
   "rooms": 1,
   "smoking": "noSmoking",
   "interval_seconds": 300,
   "notify_disappear": false,
   "heartbeat_hours": 0,
-  "paused": true
+  "paused": false
 }
